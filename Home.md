@@ -19,5 +19,5 @@ This code sample is written with Swift 3 on Xcode 8.2.1 targeting on iOS 10.2
 Open WeatherDemo.xcodeproj after download
 # Screenshots
 
-* <img src="https://github.com/jacky999/AcronymSearch/wiki/images/Wait_indicator.png" height="384" width="192">
+<img src="https://github.com/jacky999/AcronymSearch/wiki/images/Wait_indicator.png" height="384" width="192">
 <img src="https://github.com/jacky999/AcronymSearch/wiki/images/Search_result.png" height="384" width="192">
